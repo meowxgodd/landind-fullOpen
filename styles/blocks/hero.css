@@ -1,0 +1,46 @@
+.hero {
+	padding: 51px;
+}
+
+.heroBlockBack {
+	background-image: url("/assets/image/backOne.png");
+	background-repeat: no-repeat;
+	background-size: cover;
+	padding: 101px 87px;
+	min-height: 620px;
+	border-radius: 32px;
+}
+
+.heroBlockText {
+	max-width: 837px;
+}
+
+.heroTitle {
+	margin-bottom: 26px;
+
+	font-weight: 800;
+	font-size: 70px;
+	color: #FFFFFF;
+}
+
+.heroText {
+	margin-bottom: 90px;
+
+	font-weight: 700;
+	font-size: 24px;
+	color: #FFFFFF;
+
+
+}
+
+.heroBtn {
+	padding: 25px 39px;
+	background-color: #FF9900;
+	border-radius: 16px;
+
+	font-weight: 700;
+	font-size: 23px;
+	color: #FFFFFF;
+
+
+}

@@ -1,0 +1,152 @@
+.footer {
+	background-color: #000000;
+}
+
+.footerBlockHero {
+	padding: 50px 0;
+	display: flex;
+	gap: 32px;
+	justify-content: space-between;
+	align-items: center;
+	flex-wrap: wrap;
+
+}
+
+
+.footerLogo {
+	margin-bottom: 20px;
+}
+
+.footerList {
+	margin-bottom: 90px;
+}
+
+
+.footerItem {
+
+	font-weight: 600;
+	font-size: 18px;
+	line-height: 36px;
+	color: #CACACA;
+}
+
+.footerListImg {
+	display: flex;
+	gap: 25px;
+}
+
+.footerFormTitle {
+	margin-bottom: 25px;
+
+	font-weight: 400;
+	font-size: 48px;
+	color: #CACACA;
+}
+
+
+
+
+.formBlock {
+	display: flex;
+	flex-direction: column;
+
+}
+
+.formInput {
+	padding: 14px 24px;
+	border-radius: 16px;
+	background-color: #414141;
+	margin-bottom: 25px;
+
+	font-weight: 400;
+	font-size: 16px;
+	line-height: 32px;
+	color: #CACACA;
+
+
+}
+
+.formTextArea {
+	margin-bottom: 32px;
+	border-radius: 16px;
+	padding: 14px 24px;
+	background-color: #414141;
+	min-height: 150px;
+	max-width: 570px;
+	
+
+	font-weight: 400;
+	font-size: 16px;
+	line-height: 32px;
+	color: #CACACA;
+}
+
+.btnBlockForm {
+	display: flex;
+	align-items: center;
+	gap: 22px;
+}
+
+
+.formBtn {
+	padding: 19px 52px;
+	background-color: #FF9900;
+	border-radius: 16px;
+
+
+	font-weight: 700;
+	font-size: 16px;
+	color: #ffffff;
+
+}
+
+
+.formLink {
+
+
+	font-size: 16px;
+	line-height: 32px;
+	color: #CACACA;
+
+}
+
+
+
+
+.footerText {
+
+	font-size: 16px;
+	line-height: 32px;
+	color: #CACACA;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.footerText {
+	max-width: 363px;
+}

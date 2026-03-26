@@ -1,0 +1,70 @@
+.stagesTitle {
+	margin-bottom: 32px;
+
+	font-weight: 400;
+	font-size: 48px;
+	color: #000000;
+
+
+}
+
+.stagesSubTitle {
+	margin-bottom: 8px;
+
+	font-weight: 700;
+	font-size: 24px;
+	line-height: 32px;
+	color: #000000;
+
+
+}
+
+.stagesText {
+	margin-bottom: 18px;
+	max-width: 758px;
+
+
+	font-size: 16px;
+	line-height: 32px;
+	color: #000;
+
+
+}
+
+.stagesBlockHero {
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 32px;
+}
+
+
+.stagesBtnOne {
+	padding: 20px 38px;
+	margin-right: 32px;
+	background-color: #FF9900;
+	border-radius: 16px;
+
+	font-weight: 700;
+	font-size: 16px;
+	color: #fff;
+
+
+
+}
+
+.stagesBtnTwo {
+	padding: 20px 38px;
+	border-radius: 16px;
+	border: 1px solid #000000;
+
+	font-size: 16px;
+	color: #000;
+
+
+}
+
+.stagesImg {
+	overflow: hidden;
+	max-width: 870px;
+}

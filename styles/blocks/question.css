@@ -1,0 +1,40 @@
+.questionTitle {
+	margin-bottom: 32px;
+
+	font-weight: 400;
+	font-size: 48px;
+	color: #000;
+
+}
+
+.questionList {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 32px;
+}
+
+.questionItem {
+	flex: 1 1 460px;
+	padding: 65px 60px;
+	max-width: 568px;
+	border: 1px solid #CACACA;
+	border-radius: 32px;
+}
+
+
+
+.questionItemTitle {
+	margin-bottom: 8px;
+
+	font-weight: 700;
+	font-size: 24px;
+	color: #000;
+}
+
+.questionItemText {
+
+	font-size: 16px;
+	line-height: 32px;
+	color: #000;
+
+}

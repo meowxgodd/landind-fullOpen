@@ -1,0 +1,105 @@
+.joinUsTitle {
+	margin-bottom: 20px;
+
+	font-weight: 400;
+	font-size: 48px;
+	color: #000000;
+
+}
+
+.joinUsText {
+	margin-bottom: 50px;
+	max-width: 1235px;
+
+	font-size: 16px;
+	line-height: 32px;
+	color: #000000;
+
+}
+
+.joinUsBlockHero {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 32px;
+
+}
+
+
+.joinUsBlock {
+	display: flex;
+	max-width: 868px;
+	width: 100%;
+	align-items: flex-end;
+	background-image: url("/assets/image/backTwo.png");
+	background-repeat: no-repeat;
+	background-size: cover;
+	border-radius: 32px;
+	min-height: 500px;
+
+}
+
+.joinUsBlockText {
+	display: flex;
+	width: 100%;
+	justify-content: space-between;
+	align-items: center;
+	background-color: #00000080;
+	border-radius: 32px;
+	padding: 50px;
+
+
+
+
+}
+
+.joinUsSubText {
+	max-width: 433px;
+
+	font-weight: 700;
+	font-size: 16px;
+	line-height: 32px;
+	color: #FFFFFF;
+
+}
+
+.joinUsBlockBtn {
+	padding: 20px 38px;
+	outline: 3px solid #FF9900;
+	border-radius: 16px;
+
+	font-weight: 700;
+	font-size: 16px;
+	color: #FFFFFF;
+
+}
+
+.joinUsList {
+	display: flex;
+	flex-direction: column;
+	gap: 32px;
+}
+
+.joinUsItem {
+	display: flex;
+	max-width: 868px;
+	padding: 65px 60px;
+	border: 1px solid #CACACA;
+	border-radius: 32px;
+	gap: 50px;
+}
+
+
+.joinUsSubTitle {
+	margin-bottom: 8px;
+
+	font-weight: 700;
+	font-size: 24px;
+	color: #000000;
+}
+
+.joinUsItemText {
+	font-size: 16px;
+	line-height: 32px;
+	color: #000000;
+
+}
