@@ -37,10 +37,47 @@
 	color: #CACACA;
 }
 
+
+.footerItemLink {
+	transition: color 0.3s ease-in-out;
+}
+
+.footerItemLink:hover {
+	color: #FF9900;
+}
+
+.footerItemLink:focus {
+	color: #CACACA;
+	outline: 2px solid #FF9900;
+	outline-offset: 5px;
+}
+
+.footerItemLink:active {
+	color: #E1670E;
+}
+
+
 .footerMassege {
 	display: flex;
 	gap: 25px;
 	color: #666666;
+}
+
+.linkMassege {
+	transition: color 0.3s ease-in-out;
+}
+
+.linkMassege:hover {
+	color: #FF9900;
+}
+
+.linkMassege:focus {
+	outline: 2px solid #FF9900;
+	outline-offset: 5px;
+}
+
+.linkMassege:active {
+	color: #E1670E;
 }
 
 .formBlockHero {
@@ -78,6 +115,15 @@
 	background-color: #414141;
 	color: #CACACA;
 	min-height: 60px;
+	transition: background-color 0.3s ease-in-out;
+}
+
+.formInput:hover {
+	background-color: #666666;
+}
+
+.formInput:focus {
+	background-color: #666666;
 }
 
 .formInput::placeholder {
@@ -86,6 +132,12 @@
 	line-height: 32px;
 	color: #CACACA;
 }
+
+.formInput:active::placeholder {
+	color: #FFFFFF;
+}
+
+
 
 .formTextArea {
 	margin-bottom: 7px;
@@ -96,8 +148,17 @@
 	max-width: 570px;
 	width: 100%;
 	color: #CACACA;
+	transition: background-color 0.3s ease-in-out;
+
+}
 
 
+.formTextArea:hover {
+	background-color: #666666;
+}
+
+.formTextArea:focus {
+	background-color: #666666;
 }
 
 .formTextArea::placeholder {
@@ -107,10 +168,16 @@
 	color: #CACACA;
 }
 
+.formTextArea:active::placeholder {
+	color: #FFFFFF;
+}
+
+
+
 .btnBlockForm {
 	display: flex;
 	align-items: center;
-	gap: 22px;
+	gap: 19px;
 }
 
 
@@ -124,26 +191,84 @@
 	font-size: 16px;
 	color: #ffffff;
 
+	transition: background-color 0.3s ease-in-out;
+
+}
+
+.formBtn:hover {
+	background-color: #FFB84D;
+}
+
+.formBtn:focus {
+	background-color: #FFB84D;
+}
+
+.formBtn:active {
+	background-color: #E1670E;
 }
 
 .checkLabel {
 	user-select: none;
 	cursor: pointer;
+
 }
+
+.newCheckBox {
+	appearance: none;
+
+}
+
+
 
 
 .formCheckText {
-
+	position: relative;
 	font-size: 16px;
 	line-height: 32px;
 	color: #CACACA;
+	padding-left: 18px;
+}
+
+.formCheckText::before {
+	content: "";
+	position: absolute;
+	left: 0;
+	top: 50%;
+	width: 14px;
+	height: 14px;
+	outline: 1px solid #CACACA;
+	transform: translateY(-50%);
 
 }
 
+.formCheckText::after {
+	content: "";
+	position: absolute;
+	left: 0;
+	width: 14px;
+	height: 14px;
+	top: 50%;
+	transform: translateY(-50%);
+	background-image: url("/assets/image/srtelka.svg");
+	background-repeat: no-repeat;
+	background-position: center;
+	opacity: 0;
+	transition: opacity 0.3s;
+}
+
+.newCheckBox:checked+.formCheckText::after {
+	opacity: 1;
+}
+
+.footerBlockText {
+	display: flex;
+	justify-content: flex-end;
+	max-width: 568px;
+	width: 100%;
+}
 
 .footerText {
-	padding-left: 12%;
-	max-width: 568px;
+	max-width: 363px;
 
 	font-size: 16px;
 	line-height: 32px;

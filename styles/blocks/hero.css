@@ -41,6 +41,19 @@
 	font-weight: 700;
 	font-size: 23px;
 	color: #FFFFFF;
+	transition: background-color 0.3s ease-in-out;
 
 
+}
+
+.heroBtn:hover {
+	background-color: #FFB84D;
+}
+
+.heroBtn:focus {
+	background-color: #FFB84D;
+}
+
+.heroBtn:active {
+	background-color: #E1670E;
 }

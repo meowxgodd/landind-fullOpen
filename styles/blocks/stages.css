@@ -54,9 +54,21 @@
 	font-weight: 700;
 	font-size: 16px;
 	color: #fff;
+	transition: background-color 0.3s ease-in-out;
+
+}
+
+.stagesBtnLeft:hover {
+	background-color: #FFB84D;
+}
+
+.stagesBtnLeft:focus {
+	background-color: #FFB84D;
+}
 
 
-
+.stagesBtnLeft:active {
+	background-color: #E1670E;
 }
 
 .stagesBtnRight {
@@ -66,7 +78,26 @@
 
 	font-size: 16px;
 
+	transition: background-color 0.3s ease-in-out, color 0.3s ease-in-out, border 0.3s ease-in-out;
+}
 
+.stagesBtnRight:hover {
+	background-color: #666666;
+	color: #FFFFFF;
+	border: 1px solid #666666;
+}
+
+.stagesBtnRight:focus {
+	background-color: #666666;
+	color: #FFFFFF;
+	border: 1px solid #666666;
+}
+
+
+.stagesBtnRight:active {
+	background-color: #000000;
+	color: #FFFFFF;
+	border: 1px solid #000000;
 }
 
 .stagesImg {

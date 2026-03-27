@@ -29,16 +29,82 @@
 	margin-right: 85px;
 }
 
+
 .navList {
 	display: flex;
 	flex-wrap: wrap;
 	gap: 85px;
 }
 
-/* .navItem {} */
+
+
+.navItem {
+	position: relative;
+}
 
 .navItemLink {
+
 	font-weight: 600;
 	font-size: 18px;
+	transition: color 0.3s ease-in-out;
+
+
+}
+
+
+.navItemLink::after {
+	content: "";
+	position: absolute;
+	left: 0;
+	bottom: -7px;
+	width: 100%;
+	height: 2px;
+	background-color: #FF9900;
+	opacity: 0;
+	transition: opacity 0.3s ease-in-out, background-color 0.3s ease-in-out;
+
+}
+
+.navItemLink:hover::after {
+	opacity: 1;
+}
+
+.navItemLink:focus {
+	outline: 2px solid #FF9900;
+	outline-offset: 5px;
+
+}
+
+.navItemLink:focus::after {
+	opacity: 0;
+}
+
+.navItemLink:active {
+	color: #E1670E;
+	outline: none;
+}
+
+.navItemLink:active::after {
+	background-color: #E1670E;
+	opacity: 1;
+}
+
+.headerBtn {
+	transition: color 0.3s ease-in-out;
+}
+
+.headerBtn:hover {
+	color: #FF9900;
+
+}
+
+.headerBtn:focus {
+	outline: 2px solid #FF9900;
+	outline-offset: 4px;
+}
+
+
+.headerBtn:active {
 	color: #000000;
+	outline: none;
 }

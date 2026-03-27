@@ -30,7 +30,7 @@
 	/* flex: 1 1 600px; это свойство применяется для того чтобы не было постого простанастрва при сжатии сайта */
 	flex: 1 1 600px;
 	max-width: 868px;
-	min-height: 622px;
+	max-height: 622px;
 	width: 100%;
 	align-items: flex-end;
 	background-image: url("/assets/image/backTwo.png");
@@ -81,6 +81,22 @@
 	font-size: 16px;
 	color: #FFFFFF;
 
+	transition: background-color 0.3s ease-in-out, outline 0.3s ease-in-out;
+
+}
+
+.aboutBtn:hover {
+
+	background-color: #FF9900;
+}
+
+.aboutBtn:focus {
+	background-color: #FF9900;
+}
+
+.aboutBtn:active {
+	outline: 3px solid #E1670E;
+	background-color: #E1670E;
 }
 
 .aboutList {
@@ -96,6 +112,7 @@
 	gap: 50px;
 	overflow: hidden;
 	max-width: 868px;
+	max-height: 295px;
 	padding: 65px 60px;
 	border: 1px solid #CACACA;
 	border-radius: 32px;
@@ -110,9 +127,7 @@
 
 .aboutSubTitle {
 	margin-bottom: 8px;
-
 	font-weight: 700;
-	line-height: 100%;
 	font-size: 24px;
 
 }
