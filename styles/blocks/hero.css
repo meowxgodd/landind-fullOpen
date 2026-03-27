@@ -1,12 +1,12 @@
 .hero {
-	padding: 51px;
+	padding: 50px 0;
 }
 
 .heroBlockBack {
 	background-image: url("/assets/image/backOne.png");
 	background-repeat: no-repeat;
 	background-size: cover;
-	padding: 101px 87px;
+	padding: 100px 80px;
 	min-height: 620px;
 	border-radius: 32px;
 }
@@ -16,7 +16,7 @@
 }
 
 .heroTitle {
-	margin-bottom: 26px;
+	margin-bottom: 24px;
 
 	font-weight: 800;
 	font-size: 70px;
@@ -24,7 +24,7 @@
 }
 
 .heroText {
-	margin-bottom: 90px;
+	margin-bottom: 93px;
 
 	font-weight: 700;
 	font-size: 24px;

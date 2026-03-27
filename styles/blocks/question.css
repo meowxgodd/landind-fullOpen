@@ -3,7 +3,7 @@
 
 	font-weight: 400;
 	font-size: 48px;
-	color: #000;
+
 
 }
 
@@ -24,17 +24,18 @@
 
 
 .questionItemTitle {
-	margin-bottom: 8px;
+	max-width: 412px;
 
+	margin-bottom: 8px;
 	font-weight: 700;
 	font-size: 24px;
-	color: #000;
+
 }
 
 .questionItemText {
 
 	font-size: 16px;
 	line-height: 32px;
-	color: #000;
+
 
 }

@@ -1,23 +1,23 @@
-.joinUsTitle {
+.aboutTitle {
 	margin-bottom: 20px;
 
 	font-weight: 400;
 	font-size: 48px;
-	color: #000000;
+
 
 }
 
-.joinUsText {
+.aboutText {
 	margin-bottom: 50px;
 	max-width: 1235px;
 
 	font-size: 16px;
 	line-height: 32px;
-	color: #000000;
+
 
 }
 
-.joinUsBlockHero {
+.aboutBlockHero {
 	display: flex;
 	flex-wrap: wrap;
 	gap: 32px;
@@ -25,20 +25,30 @@
 }
 
 
-.joinUsBlock {
+.aboutBlock {
 	display: flex;
+	/* flex: 1 1 600px; это свойство применяется для того чтобы не было постого простанастрва при сжатии сайта */
+	flex: 1 1 600px;
 	max-width: 868px;
+	min-height: 622px;
 	width: 100%;
 	align-items: flex-end;
 	background-image: url("/assets/image/backTwo.png");
 	background-repeat: no-repeat;
 	background-size: cover;
+	background-position: center;
 	border-radius: 32px;
-	min-height: 500px;
+	overflow: hidden;
+
 
 }
 
-.joinUsBlockText {
+
+.aboutBlockImg {
+	display: none;
+}
+
+.aboutBlockText {
 	display: flex;
 	width: 100%;
 	justify-content: space-between;
@@ -52,7 +62,7 @@
 
 }
 
-.joinUsSubText {
+.aboutSubText {
 	max-width: 433px;
 
 	font-weight: 700;
@@ -62,7 +72,7 @@
 
 }
 
-.joinUsBlockBtn {
+.aboutBtn {
 	padding: 20px 38px;
 	outline: 3px solid #FF9900;
 	border-radius: 16px;
@@ -73,33 +83,43 @@
 
 }
 
-.joinUsList {
+.aboutList {
 	display: flex;
+	flex: 1 1 600px;
 	flex-direction: column;
 	gap: 32px;
 }
 
-.joinUsItem {
+.aboutItem {
 	display: flex;
+	align-items: center;
+	gap: 50px;
+	overflow: hidden;
 	max-width: 868px;
 	padding: 65px 60px;
 	border: 1px solid #CACACA;
 	border-radius: 32px;
-	gap: 50px;
+
+
+}
+
+.aboutItemBlock {
+	max-width: 452px;
 }
 
 
-.joinUsSubTitle {
+.aboutSubTitle {
 	margin-bottom: 8px;
 
 	font-weight: 700;
+	line-height: 100%;
 	font-size: 24px;
-	color: #000000;
+
 }
 
-.joinUsItemText {
+.aboutItemText {
+
 	font-size: 16px;
 	line-height: 32px;
-	color: #000000;
 
 }
