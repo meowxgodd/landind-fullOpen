@@ -11,16 +11,21 @@
 	display: flex;
 	flex-wrap: wrap;
 	gap: 32px;
+
 }
 
 .questionItem {
-	flex: 1 1 460px;
+	flex: 1 1 250px;
 	padding: 65px 60px;
 	max-width: 568px;
 	border: 1px solid #CACACA;
 	border-radius: 32px;
+	transition: transform 0.3s ease-in-out;
 }
 
+.questionItem:hover {
+	transform: scale(1.02);
+}
 
 
 .questionItemTitle {
@@ -38,4 +43,55 @@
 	line-height: 32px;
 
 
+}
+
+@media (max-width: 1366px) {
+	.questionList {
+		display: flex;
+		flex-wrap: wrap;
+	}
+
+	.questionItem {
+		max-width: 1170px;
+		width: 100%;
+		flex: 1 1 1170px;
+	}
+
+	.questionItemTitle {
+		max-width: 780px;
+		width: 100%;
+	}
+
+	.questionItemText {
+		max-width: 799px;
+		width: 100%;
+	}
+}
+
+
+@media (max-width: 1200px) {
+
+
+	.questionItem {
+		max-width: 1170px;
+		width: 100%;
+
+	}
+}
+
+@media(max-width: 992px) {
+	.questionItem {
+		padding: 35px 40px;
+
+	}
+
+	.questionItemTitle {
+		max-width: 563px;
+		width: 100%;
+	}
+
+	.questionItemText {
+		max-width: 563px;
+		width: 100%;
+	}
 }

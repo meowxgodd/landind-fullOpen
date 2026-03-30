@@ -262,6 +262,7 @@
 
 .footerBlockText {
 	display: flex;
+	flex: 1 1 280px;
 	justify-content: flex-end;
 	max-width: 568px;
 	width: 100%;
@@ -274,4 +275,38 @@
 	line-height: 32px;
 	color: #CACACA;
 
+}
+
+
+@media (max-width: 1366px) {
+	.footerBlockText {
+		display: none;
+	}
+}
+
+
+@media (max-width: 1200px) {}
+
+@media(max-width: 992px) {
+	.footerBlockHero {
+		flex-direction: column-reverse;
+		gap: 50px;
+	}
+
+	.footerLogo {
+		margin-bottom: 16px;
+	}
+
+	.footerList {
+		display: none;
+	}
+
+	.footerFormTitle {
+		max-width: 408px;
+		width: 100%;
+	}
+
+	.formBtn {
+		padding: 19px 37.5px;
+	}
 }

@@ -5,6 +5,7 @@
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<title>Евклид</title>
 		<link rel="stylesheet" href="/styles/global.css" />
+		<script src="script.js" defer></script>
 	</head>
 	<body>
 		<header class="header">
@@ -83,7 +84,6 @@
 				</div>
 			</section>
 
-			<!-- изменить название классов в секии joinUs на about -->
 			<section id="sectionAbout" class="about sectionOffset">
 				<div class="container">
 					<h2 class="aboutTitle">О нас</h2>
@@ -107,7 +107,7 @@
 					<div class="aboutBlockHero">
 						<div class="aboutBlock">
 							<img
-								src="/assets/image/backOne.png"
+								src="/assets/image/mobileAbout.png"
 								alt="строитель"
 								class="aboutBlockImg"
 							/>
@@ -197,13 +197,28 @@
 							</div>
 						</div>
 
-						<!-- добавть тег <picture></picture> от большего к меньшему расширению надо еще посмотреть как это работет-->
+						<picture class="stagesPic">
+							<source
+								srcset="/assets/image/mobileStages.png"
+								media="(max-width: 576px)"
+							/>
 
-						<img
-							src="/assets/image/backThree.png"
-							alt="проведение консультации"
-							class="stagesImg"
-						/>
+							<source
+								srcset="/assets/image/miniTableStages.png"
+								media="(max-width: 768px)"
+							/>
+
+							<source
+								srcset="/assets/image/tabletStages.png"
+								media="(max-width: 1200px)"
+							/>
+
+							<img
+								src="/assets/image/deckstop.png"
+								alt="проведение консультации"
+								class="stagesImg"
+							/>
+						</picture>
 					</div>
 				</div>
 			</section>

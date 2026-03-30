@@ -29,6 +29,17 @@
 	margin-right: 85px;
 }
 
+.burger {
+
+	display: none;
+	flex-direction: column;
+	gap: 5px;
+	background: none;
+	border: none;
+	cursor: pointer;
+
+}
+
 
 .navList {
 	display: flex;
@@ -107,4 +118,88 @@
 .headerBtn:active {
 	color: #000000;
 	outline: none;
+}
+
+@media (max-width: 1200px) {
+	.nav {
+		margin-right: 105px;
+	}
+
+	.headerLogo {
+		max-width: 150px;
+		min-height: 48px;
+	}
+
+	.navList {
+		gap: 60px;
+	}
+
+}
+
+
+@media (max-width: 992px) {
+	.headerLogo {
+		max-width: 110px;
+		min-height: 35px;
+	}
+
+	.nav {
+		margin-right: 43px;
+	}
+
+	.navList {
+		gap: 40px;
+	}
+
+	.navItemLink {
+		font-weight: 700;
+		font-size: 16px;
+	}
+}
+
+@media(max-width: 576px) {
+
+	.header {
+		padding: 17px 0 40px;
+	}
+
+
+	.headerBlock {
+		gap: 20px;
+		max-width: 290px;
+		width: 100%;
+		flex-wrap: wrap;
+	}
+
+
+
+	.nav {
+		max-width: 399px;
+		width: 100%;
+		order: 2;
+		overflow-x: auto;
+		overflow-y: hidden;
+		scrollbar-width: none;
+		/* Firefox */
+		-ms-overflow-style: none;
+		/* IE/Edge */
+	}
+
+	.navList {
+		line-height: 100%это и;
+		gap: 24px;
+		flex-wrap: nowrap;
+	}
+
+	.navItemLink {
+		min-width: 144px;
+
+	}
+
+
+
+	.headerBtn {
+		order: 1;
+	}
+
 }

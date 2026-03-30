@@ -110,3 +110,41 @@
 	height: 100%;
 
 }
+
+
+@media (max-width: 1200px) {
+
+
+	.stagesText {
+		max-width: 437px;
+		width: 100%;
+	}
+
+	.stagesPic {
+
+		max-width: 518px;
+		min-height: 689px;
+
+	}
+}
+
+
+@media(max-width: 992px) {
+	.stagesText {
+		max-width: 667px;
+		width: 100%;
+		min-height: 352px;
+		margin-bottom: 25px;
+	}
+
+	.stagesBlockHero {
+		flex-direction: column-reverse;
+	}
+
+	.stagesPic {
+		max-width: 668px;
+		width: 100%;
+		min-height: 284px;
+
+	}
+}

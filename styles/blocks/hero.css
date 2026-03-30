@@ -57,3 +57,106 @@
 .heroBtn:active {
 	background-color: #E1670E;
 }
+
+@media (max-width: 1200px) {
+	.hero {
+		padding: 40px 0;
+	}
+
+	.heroBlockBack {
+		background-image: url("/assets/image/tableBack.png");
+		background-repeat: no-repeat;
+		background-size: cover;
+		padding: 160px 77px;
+	}
+
+	.heroTitle {
+		max-width: 770px;
+		width: 100%;
+		min-height: 146px;
+		font-size: 60px;
+		margin-bottom: 16px;
+	}
+
+	.heroText {
+		font-size: 20px;
+		max-width: 660px;
+		width: 100%;
+		min-height: 48px;
+		margin-bottom: 60px;
+
+	}
+
+	.heroBtn {
+		padding: 24.5px 34.5px;
+		font-size: 24px;
+	}
+}
+
+@media(max-width: 992px) {
+	.heroBlockBack {
+		background-image: url("/assets/image/miniTableBack.png");
+		background-repeat: no-repeat;
+		background-size: cover;
+		padding: 150px 40px;
+	}
+
+	.heroTitle {
+		max-width: 588px;
+		width: 100%;
+		font-size: 50px;
+
+	}
+
+	.heroText {
+		font-size: 18px;
+		max-width: 588px;
+		width: 100%;
+	}
+
+	.heroBtn {
+		padding: 25px 39px;
+		font-size: 23px;
+	}
+
+}
+
+
+@media(max-width: 576px) {
+	.hero {
+		padding: 60px 0;
+	}
+
+	.heroBlockBack {
+		background-image: url("/assets/image/mobilBack.png");
+		background-repeat: no-repeat;
+		background-size: cover;
+		max-width: 290px;
+		width: 100%;
+		min-height: 308px;
+		text-align: center;
+		padding: 60px 22px;
+	}
+
+	.heroTitle {
+		margin-bottom: 6px;
+		max-width: 247px;
+		width: 100%;
+		min-height: 49px;
+		font-size: 20px;
+	}
+
+	.heroText {
+		margin-bottom: 32px;
+		max-width: 247px;
+		width: 100%;
+		min-height: 61px;
+		font-size: 12px;
+	}
+
+	.heroBtn {
+		padding: 13px 28px;
+		font-size: 12px;
+		border-radius: 8px;
+	}
+}

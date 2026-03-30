@@ -27,10 +27,10 @@
 
 .aboutBlock {
 	display: flex;
-	/* flex: 1 1 600px; это свойство применяется для того чтобы не было постого простанастрва при сжатии сайта */
+	/* flex: 1 1 600px; это свойство применяется для того чтобы не было пустого простанастрва при сжатии сайта */
 	flex: 1 1 600px;
 	max-width: 868px;
-	max-height: 622px;
+	min-height: 622px;
 	width: 100%;
 	align-items: flex-end;
 	background-image: url("/assets/image/backTwo.png");
@@ -50,6 +50,8 @@
 
 .aboutBlockText {
 	display: flex;
+	flex: 1 1 450px;
+	gap: 32px;
 	width: 100%;
 	justify-content: space-between;
 	align-items: center;
@@ -108,11 +110,12 @@
 
 .aboutItem {
 	display: flex;
+	flex-wrap: wrap;
 	align-items: center;
 	gap: 50px;
 	overflow: hidden;
 	max-width: 868px;
-	max-height: 295px;
+	min-height: 295px;
 	padding: 65px 60px;
 	border: 1px solid #CACACA;
 	border-radius: 32px;
@@ -122,6 +125,7 @@
 
 .aboutItemBlock {
 	max-width: 452px;
+	flex: 1 1 300px;
 }
 
 
@@ -136,5 +140,142 @@
 
 	font-size: 16px;
 	line-height: 32px;
+
+}
+
+
+@media (max-width: 1366px) {
+	.aboutBlock {
+		max-width: 1170px;
+		width: 100%;
+
+	}
+
+	.aboutItem {
+
+		max-width: 1170px;
+		width: 100%;
+
+	}
+
+	.aboutItemBlock {
+		max-width: 810px;
+		width: 100%;
+	}
+}
+
+
+@media (max-width: 1200px) {
+
+
+	.aboutText {
+		max-width: 924px;
+		width: 100%;
+		margin-bottom: 60px;
+	}
+
+	.aboutSubText {
+		max-width: 454px;
+		width: 100%;
+	}
+
+	.aboutItemBlock {
+		max-width: 452px;
+		width: 100%;
+	}
+
+	.aboutList {
+		max-width: 1170px;
+		width: 100%;
+	}
+
+	.aboutItem {
+		max-width: 1170px;
+		padding: 65px 77px;
+	}
+
+
+}
+
+
+@media(max-width: 992px) {
+	.aboutBlockText {
+		padding: 34px 40px;
+	}
+
+	.aboutSubText {
+		max-width: 366px;
+		width: 100%;
+
+	}
+
+	.aboutImg {
+		max-width: 114px;
+
+	}
+
+	.aboutItem {
+		max-height: 235px;
+		padding: 35px 40px;
+		gap: 16px
+	}
+}
+
+
+@media(max-width: 576px) {
+	.aboutTitle {
+		font-size: 24px;
+
+	}
+
+	.aboutText {
+		margin-bottom: 14px;
+		font-size: 14px;
+		line-height: 28px;
+	}
+
+	.aboutBlock {
+		background: none;
+		flex-direction: column;
+		align-items: flex-start;
+
+	}
+
+
+	.aboutBlockImg {
+		display: block;
+		margin-bottom: 8px;
+		border-radius: 16px;
+	}
+
+
+	.aboutBlockText {
+		min-height: 192px;
+		align-items: start;
+		gap: 12px;
+		justify-content: start;
+		flex-direction: column;
+		background: none;
+		border-radius: 0;
+	}
+
+	.aboutSubText {
+
+		font-size: 14px;
+		line-height: 28px;
+		font-weight: 400;
+		color: #000000;
+	}
+
+	.aboutBtn {
+		padding: 12.31px 44px;
+		border-radius: 8px;
+		color: #FF9900;
+		font-size: 12px;
+		outline: 2px solid #FF9900;
+	}
+
+
+
 
 }
